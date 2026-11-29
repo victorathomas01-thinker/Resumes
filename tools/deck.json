@@ -1,0 +1,79 @@
+[
+  {
+    "key": "Software_Engineering",
+    "summary": "Computer Science student building deployed TypeScript web applications, Python API workflows and SQL-backed tools. Project experience includes automated browser checks, data validation and reproducible demonstrations, alongside customer-facing operational responsibility.",
+    "order": [
+      "Tasteprint",
+      "JobAgent",
+      "Marvel Rivals Stat Tracker"
+    ],
+    "id": "dev",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  },
+  {
+    "key": "Systems_Integration",
+    "summary": "Computer Science student developing Python API integrations, relational data workflows and web applications. Builds validation, bounded retries, database migrations and automated checks, with incident documentation and operational coordination experience.",
+    "order": [
+      "JobAgent",
+      "Marvel Rivals Stat Tracker",
+      "Tasteprint"
+    ],
+    "id": "integration",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  },
+  {
+    "key": "Data_Analytics",
+    "summary": "Computer Science student concentrating in Data Science, with SQL, Python and Power BI project experience. Builds browser data extraction, validation and reporting workflows using clearly labeled synthetic demonstrations and repeatable checks.",
+    "order": [
+      "Marvel Rivals Stat Tracker",
+      "JobAgent",
+      "Tasteprint"
+    ],
+    "id": "data",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  },
+  {
+    "key": "IT_Infrastructure_Support",
+    "summary": "Computer Science student with customer-facing operations experience, incident documentation and Python automation projects. Brings Linux/Unix basics, clear communication and independent operational responsibility to supervised IT support and infrastructure work.",
+    "order": [
+      "JobAgent",
+      "Marvel Rivals Stat Tracker",
+      "Tasteprint"
+    ],
+    "id": "support",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  },
+  {
+    "key": "Healthcare_Application_Support",
+    "summary": "Computer Science student developing Python API workflows and SQL-backed data tools, with customer service and incident documentation experience. Interested in healthcare application support and integration, bringing automated validation and institutional safety-protocol experience.",
+    "order": [
+      "JobAgent",
+      "Marvel Rivals Stat Tracker",
+      "Tasteprint"
+    ],
+    "id": "health",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  },
+  {
+    "key": "Industrial_IT_Integration",
+    "summary": "Computer Science student with completed computer engineering coursework in C++, digital logic, circuit theory and instrumentation labs. Builds Python API and SQL data workflows with automated validation; seeks supervised industrial IT or systems integration experience.",
+    "order": [
+      "JobAgent",
+      "Marvel Rivals Stat Tracker",
+      "Tasteprint"
+    ],
+    "id": "industrial",
+    "coursework": "Completed coursework: C++ Programming, Digital Logic, Network Theory I/II (circuit theory), Instrumentation and Networks Lab, Computer Organization, Database Design and Implementation"
+  },
+  {
+    "key": "Student_Application_Development",
+    "summary": "Computer Science student graduating December 2027, with deployed web applications, Python services and relational data projects. Brings JavaScript/TypeScript, SQL, automated testing and operational documentation experience to paid student development and application support.",
+    "order": [
+      "JobAgent",
+      "Tasteprint",
+      "Marvel Rivals Stat Tracker"
+    ],
+    "id": "student",
+    "coursework": "Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems"
+  }
+]

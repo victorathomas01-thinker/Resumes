@@ -1,0 +1,47 @@
+VICTOR THOMAS
+
+Charlotte, NC | (910) 434-2466 | vthoma18@charlotte.edu | LinkedIn | GitHub
+
+PROFESSIONAL SUMMARY
+
+Computer Science student with customer-facing operations experience, incident documentation and Python automation projects. Brings Linux/Unix basics, clear communication and independent operational responsibility to supervised IT support and infrastructure work.
+
+EDUCATION
+
+University of North Carolina at Charlotte | B.S. Computer Science
+
+Concentration: Data Science | Minor: Theatre | Expected December 2027
+
+Completed coursework: Database Design and Implementation, Data Structures and Algorithms in C++, Computer Organization, Introduction to Computer Systems
+
+TECHNICAL SKILLS
+
+Python, JavaScript/TypeScript, SQL, HTML/CSS; C/C++ coursework
+
+FastAPI, SQLite, PostgreSQL, REST APIs, Git/GitHub Actions, Playwright, Power BI; Linux/Unix and Bash basics
+
+WORK EXPERIENCE
+
+The Walt Disney Company | Operations Intern | Orlando, FL | Jan-Apr 2023
+
+- Handled emergency situations independently, coordinated with police, security and medical personnel, and documented incidents under institutional safety protocols.
+
+- Communicated with guests, coworkers and leadership to resolve operational issues in a high-volume environment.
+
+Richmond Community College | Lead Student Ambassador | 2018-2020
+
+- Independently coordinated venue requests, ticketing, seating, catering and documentation while supporting customers and event operations.
+
+PROJECT EXPERIENCE
+
+JobAgent | Python, FastAPI, SQLite, Playwright | GitHub
+
+- Built public job-board API adapters feeding a shared SQLite queue and FastAPI dashboard for reviewing opportunities.
+
+Marvel Rivals Stat Tracker | JavaScript, SQL, Power BI | GitHub
+
+- Built a browser extension to parse match results, identify player teams and deduplicate records before exporting validated history.
+
+Tasteprint | TypeScript, JavaScript, Vite | GitHub
+
+- Built and deployed a preference recommendation web application with explainable scoring and shareable result cards.

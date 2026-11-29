@@ -1,4 +1,3 @@
-~$*
-.DS_Store
-Thumbs.db
-*.tmp
+.qa/
+__pycache__/
+*.pyc
